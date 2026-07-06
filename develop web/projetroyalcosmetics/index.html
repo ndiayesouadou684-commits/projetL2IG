@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royalcosmetics - Accueil</title>
+    <link rel="stylesheet" href="css/style.css">  
+</head>
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <div class="logo">
+            <h1>Royalcosmetics</h1>
+        </div>
+        <!-- Menu de navigation mono-page -->
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#connexion">Connexion</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+        
+        <!-- Section Accueil -->
+        <section id="accueil" class="hero-full-width">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h2>BIENVENUE SUR NOTRE SITE</h2>
+                    <h3>Royalcosmetics : Révélez votre beauté avec Royalcosmetics</h3>
+                    <p>Maquillage soft et glow, tendances pour tous types de peau. 100% sénégalaise. Qualité et élégance pour chaque occasion.</p>
+                    <div class="scroll-arrow">↓</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Produits -->
+        <section id="produits">
+            <h2>Nos produits</h2>
+            <p>Découvrez nos gammes de maquillage.</p>
+            
+            <div class="ligne-produits">
+                <article class="cards">
+                    <h3>Maquillage Soft</h3>
+                    <p>Un style naturel et lumineux pour le quotidien. Fini hydratant, léger et confortable toute la journée.</p>
+                    <a href="detail.html" class="btn">Voir détail Soft</a>      
+                </article>
+                <div class="images-grille">
+                    <div class="image-container">
+                        <img src="image/rosa.jpeg" alt="Produit maquillage">
+                        <span class="prix-tag">28.000F CFA</span>
+                    </div>
+                    <div class="image-container">
+                        <!-- Correction : Ajout d'un nom d'image logique à la place du vide -->
+                        <img src="image/back1.png" alt="Pinceaux de maquillage">
+                        <span class="prix-tag">45.000F CFA</span>
+                    </div>
+                    <div class="image-container">
+                        <img src="image/masca.jpeg" alt="Teinte Rosa">
+                        <!-- Correction : 'priX-tag' est devenu 'prix-tag' -->
+                        <span class="prix-tag">50.000F CFA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ligne-produits inverse">
+                <article class="cards">
+                    <h3>Maquillage Glow</h3>
+                    <p>Paillettes et smoky pour briller. Pigmentation intense et tenue longue durée garantie.</p>
+                    <a href="detail.html" class="btn">Voir détail Glow</a>
+                </article>
+                <div class="images-grille">
+                    <div class="image-container">
+                        <img src="image/PAYETTE - Copie.jpeg" alt="Maquillage paillettes">
+                        <span class="prix-tag">37.000F CFA</span>
+                    </div>
+                    <div class="image-container">
+                        <img src="image/poudare.jpeg" alt="Teinte Rosa Glow">
+                        <span class="prix-tag">10.000F CFA</span>
+                    </div>
+                    <div class="image-container">
+                        <img src="image/fond de T.jpeg" alt="Produit Glow">
+                        <span class="prix-tag">22.000F CFA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À Propos -->
+        <section id="apropos">
+            <h2>À PROPOS DE Royalcosmetics</h2>
+            <div class="apropos-wrapper">
+                <img src="image/pack.jpeg" alt="Gamme complète Royalcosmetics">
+                
+                <div class="apropos-contenu">
+                    <article class="apropos-details">
+                        <div class="text-apropos">
+                            <h4>1. Présentation du projet</h4>
+                            <p>Royalcosmetics est un projet web statique réalisé dans le cadre du module Développement Web 1. C'est une boutique en ligne fictive 100% sénégalaise.</p>
+                            <h4>2. Mission et objectifs</h4>
+                            <p><strong>Mission :</strong> Rendre le maquillage de qualité accessible à toutes les femmes Africaines.</p>
+                            <p><strong>Objectifs :</strong> Présenter nos gammes via un site HTML/CSS moderne.</p>
+                        </div>
+                    </article>
+
+                    <!-- Correction : 'dequipe' et 'designer' nettoyés -->
+                    <article class="apropos-details dequipe">
+                        <div class="text-apropos">
+                            <h4>3. L'équipe</h4>
+                            <p>Nous sommes un groupe composé de 4 étudiantes :</p>
+                            <ul>
+                                <li><strong>SOUADOU NDIAYE</strong> : Cheffe de projet</li>
+                                <li><strong>ROKHYA NDIAYE</strong> : Designer</li>
+                                <li><strong>AMINATA FALL</strong> : Intégratrice</li>
+                                <li><strong>MAIMOUNA GUEYE</strong> : Testeuse</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+            
+            <div class="contact-container">
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="nom">Nom :</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email-contact">Email :</label>
+                        <!-- Correction : l'ID doit être unique, changé en 'email-contact' -->
+                        <input type="email" id="email-contact" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message :</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Envoyer</button>
+                </form>
+
+                <div class="contact-info">
+                    <p>Des questions, des commandes personnalisées ? Contactez-nous.</p>
+                    <p><strong>Email :</strong> contact@royalcosmetics.sn</p>
+                    <p><strong>Téléphone / WhatsApp :</strong> +221 77 000 00 00</p>
+                    <p><strong>Adresse :</strong> Guediawaye, Dakar, Sénégal</p>
+                    <p class="highlight">Livraison partout en Afrique</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Connexion -->
+        <section id="connexion">
+            <h2>Connexion</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="email-connexion">Email</label>
+                    <input type="email" id="email-connexion" name="email" placeholder="ex : souadou@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" name="password" placeholder="********" required>
+                </div>
+                <button type="submit" class="btn">Se connecter</button>
+            </form>
+
+            <div class="liens-bas">
+                <p>Pas encore de compte ? <a href="inscription.html">S'inscrire</a></p>
+                <a href="#accueil">Retour à l'accueil</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Unique Pied de page (placé correctement à la toute fin) -->
+    <footer>
+        <p>&copy; 2026 Royalcosmetics. Tous droits réservés. Projet L2 IG UCAB - Dr. MATY SENE.</p>
+    </footer>
+
+</body>
+</html>
